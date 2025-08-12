@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <test name="Personal loan">
+        <classes>
+            <class name="com.testngframework.TestDay2">
+                <methods>
+                    <exclude name="ThirdTest" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+ 
+    <test name="Ploan">
+        <classes>
+            <class name="com.testngframework.TestDay1">
+                <methods>
+                    <include name="FirstTest" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
